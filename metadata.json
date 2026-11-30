@@ -1,0 +1,6 @@
+{
+  "name": "Miette Demo — Fictional Bakery & Café Learning Template",
+  "description": "Fictional French madeleine bakery and café website template for learning and UI experimentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
